@@ -1,0 +1,2 @@
+# doorKnockDetector
+ドアノック音をUSBマイクで検出してPCに表示することを目指して作る
